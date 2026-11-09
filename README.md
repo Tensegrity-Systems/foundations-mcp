@@ -19,27 +19,27 @@ Cursor / Agent plugin that points at the remote MCP endpoint, plus `server.json`
 
 Tools include search, kind lists, and spec fetch (`elements_search`, `elements_list`, `elements_get`, and related). See server instructions after connect.
 
-## Install
+## Install (custom MCP)
 
-### Cursor
+**Guide:** [docs/connect-custom-mcp.md](docs/connect-custom-mcp.md) — Cursor, Claude, and VS Code via remote URL + OAuth.
 
-1. Install this plugin from the Marketplace when published, or load the repo as a local plugin.
-2. Complete OAuth when Cursor prompts for Foundations sign-in.
-3. Request access at https://tensegrity.company/elements if you do not have an account.
+Quick Cursor `mcp.json`:
 
-`mcp.json` already points at:
-
-```text
-https://foundations.tensegrity.works/mcp
+```json
+{
+  "mcpServers": {
+    "foundations": {
+      "url": "https://foundations.tensegrity.works/mcp"
+    }
+  }
+}
 ```
 
-### Claude
+1. Add the server (or load this repo as a local plugin).
+2. Complete OAuth when the host prompts for Foundations sign-in.
+3. Request access at https://tensegrity.company/elements if you do not have an account.
 
-Add a custom connector with the same HTTPS URL, then sign in with OAuth. Directory listing will use this package’s branding and docs links.
-
-### VS Code / Copilot
-
-Configure an HTTP MCP server with the URL above (after Official / GitHub MCP Registry publication).
+Marketplace / directory one-click install will be documented when those listings are live.
 
 ## Official MCP Registry
 

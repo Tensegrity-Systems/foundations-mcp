@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "foundations-elements": {
+    "foundations": {
       "url": "https://foundations.tensegrity.works/mcp"
     }
   }
