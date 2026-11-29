@@ -5,7 +5,7 @@
   "description": "Foundations MCP: Elements, Personas, and admin Spells corpus tools for agents (OAuth).",
   "version": "1.2.0",
   "repository": {
-    "url": "https://github.com/Tensegrity-Systems/foundations-elements-mcp",
+    "url": "https://github.com/Tensegrity-Systems/foundations-mcp",
     "source": "github"
   },
   "remotes": [

@@ -13,7 +13,7 @@ Public install package for the **Foundations** remote MCP server (plugin id `fou
 
 This repository is the free plugin / registry metadata. The Worker implementation stays private. Access requires a Foundations account (OAuth via https://auth.tensegrity.works). Admin accounts also get Spells tools.
 
-**Publisher (marketplaces):** GitHub org [`Tensegrity-Systems`](https://github.com/Tensegrity-Systems). Canonical repo: https://github.com/Tensegrity-Systems/foundations-elements-mcp (GitLab staging mirror; GitHub repo rename to `foundations-mcp` is optional later).
+**Publisher (marketplaces):** GitHub org [`Tensegrity-Systems`](https://github.com/Tensegrity-Systems). Canonical repo: https://github.com/Tensegrity-Systems/foundations-mcp (GitLab staging mirror may still use the older project path).
 
 ## What you get
 

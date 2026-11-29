@@ -43,7 +43,7 @@ This repo’s root [`mcp.json`](../mcp.json) uses the same URL if you load the p
 
 ### Option B — local plugin from this repo
 
-1. Clone or open [Tensegrity-Systems/foundations-elements-mcp](https://github.com/Tensegrity-Systems/foundations-elements-mcp).
+1. Clone or open [Tensegrity-Systems/foundations-mcp](https://github.com/Tensegrity-Systems/foundations-mcp).
 2. Install / load it as a Cursor plugin from disk (Agent Plugins layout: root + `.cursor-plugin/plugin.json`).
 3. Complete the same OAuth flow when prompted.
 

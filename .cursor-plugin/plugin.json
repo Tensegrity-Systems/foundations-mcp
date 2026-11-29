@@ -7,7 +7,7 @@
     "email": "support@tensegrity.company"
   },
   "homepage": "https://tensegrity.company/elements",
-  "repository": "https://github.com/Tensegrity-Systems/foundations-elements-mcp",
+  "repository": "https://github.com/Tensegrity-Systems/foundations-mcp",
   "license": "MIT",
   "keywords": ["mcp", "elements", "personas", "spells", "design-system", "ui", "foundations", "tensegrity"],
   "logo": "assets/logo.svg"
