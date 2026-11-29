@@ -1,23 +1,25 @@
-# Foundations Elements MCP
+# Foundations MCP
 
-Public install package for the **Foundations Elements** remote MCP server.
+Public install package for the **Foundations** remote MCP server (plugin id `foundations`).
 
 - **MCP URL:** https://foundations.tensegrity.works/mcp  
+- **MCP serverInfo.name:** `foundations`  
 - **Product / waitlist:** https://tensegrity.company/elements  
 - **Docs:** https://foundations.tensegrity.works/docs  
+- **Spells skill (admin):** https://foundations.tensegrity.works/skills/foundations-spells/SKILL.md  
 - **Privacy:** https://tensegrity.company/privacy  
 - **Terms:** https://tensegrity.company/terms  
 - **Support:** support@tensegrity.company  
 
-This repository is the free plugin / registry metadata. The Worker implementation stays private. Access to catalog tools requires a Foundations account (OAuth via https://auth.tensegrity.works).
+This repository is the free plugin / registry metadata. The Worker implementation stays private. Access requires a Foundations account (OAuth via https://auth.tensegrity.works). Admin accounts also get Spells tools.
 
-**Publisher (marketplaces):** GitHub org [`Tensegrity-Systems`](https://github.com/Tensegrity-Systems). Canonical repo: https://github.com/Tensegrity-Systems/foundations-elements-mcp (GitLab remains a staging mirror).
+**Publisher (marketplaces):** GitHub org [`Tensegrity-Systems`](https://github.com/Tensegrity-Systems). Canonical repo: https://github.com/Tensegrity-Systems/foundations-elements-mcp (GitLab staging mirror; GitHub repo rename to `foundations-mcp` is optional later).
 
 ## What you get
 
 Cursor / Agent plugin that points at the remote MCP endpoint, plus `server.json` for the official MCP Registry.
 
-Tools include search, kind lists, and spec fetch (`elements_search`, `elements_list`, `elements_get`, and related). See server instructions after connect.
+Tools include Elements (`elements_search`, `elements_list`, `elements_get`, …), Personas, and admin Spells (`spells_*` / `franchises_*` / `queue_*` / `runs_*`). See server instructions after connect.
 
 ## Install (custom MCP)
 

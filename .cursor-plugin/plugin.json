@@ -1,7 +1,7 @@
 {
-  "name": "foundations-elements",
-  "version": "1.0.0",
-  "description": "Foundations MCP for agents — Elements specs plus Personas roster, search, get, and council tools.",
+  "name": "foundations",
+  "version": "1.1.0",
+  "description": "Foundations MCP for agents — Elements, Personas, and admin Spells tools via OAuth.",
   "author": {
     "name": "Tensegrity",
     "email": "support@tensegrity.company"
@@ -9,6 +9,6 @@
   "homepage": "https://tensegrity.company/elements",
   "repository": "https://github.com/Tensegrity-Systems/foundations-elements-mcp",
   "license": "MIT",
-  "keywords": ["mcp", "elements", "personas", "design-system", "ui", "foundations", "tensegrity"],
+  "keywords": ["mcp", "elements", "personas", "spells", "design-system", "ui", "foundations", "tensegrity"],
   "logo": "assets/logo.svg"
 }

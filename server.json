@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "works.tensegrity/foundations",
   "title": "Foundations",
-  "description": "Foundations MCP: Elements specs plus Personas and council tools for agents (OAuth).",
-  "version": "1.1.0",
+  "description": "Foundations MCP: Elements, Personas, and admin Spells corpus tools for agents (OAuth).",
+  "version": "1.2.0",
   "repository": {
     "url": "https://github.com/Tensegrity-Systems/foundations-elements-mcp",
     "source": "github"

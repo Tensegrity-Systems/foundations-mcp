@@ -1,6 +1,6 @@
 # Connect Foundations as a custom MCP
 
-This guide adds the **remote** Foundations MCP server by URL (Elements + Personas tools). You do not run a local process. Marketplace install will be documented separately when the listing is live.
+This guide adds the **remote** Foundations MCP server by URL (plugin id `foundations`; Elements + Personas; admin accounts also see Spells tools). You do not run a local process. Marketplace install will be documented separately when the listing is live.
 
 **MCP URL:**
 
@@ -98,6 +98,7 @@ You should see human-readable tool **titles**. Admin-only tools (publish, blog w
 
 - Product / waitlist: https://tensegrity.company/elements  
 - API reference (x402 + account overview): https://foundations.tensegrity.works/docs  
+- Personas API (signed-in): https://foundations.tensegrity.works/docs/personas  
 - Privacy: https://tensegrity.company/privacy  
 - Support: support@tensegrity.company  
 
