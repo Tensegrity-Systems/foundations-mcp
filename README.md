@@ -2,15 +2,17 @@
 
 Public install package for the **Foundations** remote MCP server (plugin id `foundations`).
 
-- **MCP URL:** https://foundations.tensegrity.works/mcp  
-- **MCP serverInfo.name:** `foundations`  
-- **Product / waitlist:** https://tensegrity.company/elements  
-- **Docs:** https://foundations.tensegrity.works/docs  
-- **Privacy:** https://tensegrity.company/privacy  
-- **Terms:** https://tensegrity.company/terms  
-- **Support:** support@tensegrity.company  
+- **MCP URL:** https://foundations.tensegrity.works/mcp
+- **MCP serverInfo.name:** `foundations`
+- **Product / waitlist:** https://tensegrity.company/elements
+- **Docs:** https://foundations.tensegrity.works/docs
+- **Privacy:** https://tensegrity.company/privacy
+- **Terms:** https://tensegrity.company/terms
+- **Support:** support@tensegrity.company
 
 This repository is the free plugin / registry metadata for the platform account MCP. The Worker stays private. Access requires a Foundations account (OAuth via https://auth.tensegrity.works). The tool list matches `packages/api-contract` in `tensegrity-platform`: public Elements tools and account Personas / council tools. Operator tools are not in this install.
+
+`tooling/mcp-marketplace-sync/install/` in `tensegrity-platform` is the authoring source. The sibling checkout is no longer edited.
 
 **Publisher (marketplaces):** GitHub org [`Tensegrity-Systems`](https://github.com/Tensegrity-Systems). Canonical repo: https://github.com/Tensegrity-Systems/foundations-mcp (GitLab staging mirror may still use the older project path).
 
