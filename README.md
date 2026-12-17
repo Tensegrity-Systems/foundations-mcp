@@ -45,11 +45,13 @@ Marketplace / directory one-click install will be documented when those listings
 
 ## Official MCP Registry
 
-`server.json` declares a remote Streamable HTTP server. Preferred registry name (after domain ownership proof on `tensegrity.works`):
+`server.json` declares a remote Streamable HTTP server. Registry name:
 
 ```text
-works.tensegrity/foundations-elements
+works.tensegrity/foundations
 ```
+
+`works.tensegrity/foundations-elements` is the retired name. Do not publish it again.
 
 ## Privacy
 
