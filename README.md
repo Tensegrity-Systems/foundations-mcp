@@ -55,7 +55,7 @@ Marketplace / directory one-click install will be documented when those listings
 works.tensegrity/foundations
 ```
 
-`works.tensegrity/foundations-elements` is the retired name. Do not publish it again.
+Latest published version is 1.3.0 (2026-12-16). `works.tensegrity/foundations-elements` is `deleted` on the registry. Do not publish that name again.
 
 ## Privacy
 
