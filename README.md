@@ -6,12 +6,11 @@ Public install package for the **Foundations** remote MCP server (plugin id `fou
 - **MCP serverInfo.name:** `foundations`  
 - **Product / waitlist:** https://tensegrity.company/elements  
 - **Docs:** https://foundations.tensegrity.works/docs  
-- **Spells skill (admin):** https://foundations.tensegrity.works/skills/foundations-spells/SKILL.md  
 - **Privacy:** https://tensegrity.company/privacy  
 - **Terms:** https://tensegrity.company/terms  
 - **Support:** support@tensegrity.company  
 
-This repository is the free plugin / registry metadata. The Worker implementation stays private. Access requires a Foundations account (OAuth via https://auth.tensegrity.works). Admin accounts also get Spells tools.
+This repository is the free plugin / registry metadata for the platform account MCP. The Worker stays private. Access requires a Foundations account (OAuth via https://auth.tensegrity.works). The tool list matches `packages/api-contract` in `tensegrity-platform`: public Elements tools and account Personas / council tools. Operator tools are not in this install.
 
 **Publisher (marketplaces):** GitHub org [`Tensegrity-Systems`](https://github.com/Tensegrity-Systems). Canonical repo: https://github.com/Tensegrity-Systems/foundations-mcp (GitLab staging mirror may still use the older project path).
 
@@ -19,7 +18,12 @@ This repository is the free plugin / registry metadata. The Worker implementatio
 
 Cursor / Agent plugin that points at the remote MCP endpoint, plus `server.json` for the official MCP Registry.
 
-Tools include Elements (`elements_search`, `elements_list`, `elements_get`, …), Personas, and admin Spells (`spells_*` / `franchises_*` / `queue_*` / `runs_*`). See server instructions after connect.
+Tools on the account MCP:
+
+- Elements (public): `elements_kinds`, `elements_list`, `elements_search`, `elements_get`, `elements_index`, `elements_glyph`, `elements_machine`, `elements_compositions_search`, `elements_compositions_get`
+- Personas and councils (account): `personas_roster`, `personas_get`, `councils_run_guide`, `councils_run_submit`, `personas_findings_list`, `personas_findings_resolve`
+
+`councils_run_submit` stores a run the caller already wrote. The server does not deliberate. Publish, stage, restore, blog write, `spells_*`, `franchises_*`, and `research_*` are operator tools and are not part of this package.
 
 ## Install (custom MCP)
 

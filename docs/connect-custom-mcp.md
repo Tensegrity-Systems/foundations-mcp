@@ -1,6 +1,6 @@
 # Connect Foundations as a custom MCP
 
-This guide adds the **remote** Foundations MCP server by URL (plugin id `foundations`; Elements + Personas; admin accounts also see Spells tools). You do not run a local process. Marketplace install will be documented separately when the listing is live.
+This guide adds the **remote** Foundations account MCP by URL (plugin id `foundations`). The public surface is the Elements catalog. Personas and council tools need the same Foundations account. You do not run a local process. Marketplace install will be documented separately when the listing is live.
 
 **MCP URL:**
 
@@ -33,7 +33,7 @@ Auth is OAuth against Foundations (`https://auth.tensegrity.works`). Catalog too
 }
 ```
 
-If you already have other servers, merge only the `foundations` object into your existing `mcpServers` map. After connect, confirm both `elements_*` and `personas_*` / `councils_*` tools appear.
+If you already have other servers, merge only the `foundations` object into your existing `mcpServers` map. After connect, confirm `elements_*` tools and, on an account session, `personas_*` / `councils_run_*` tools. Operator tools do not appear.
 
 3. Save, enable the server in the MCP panel, and wait for Cursor to start OAuth.
 4. On the Foundations sign-in page, continue with Google (or reviewer username + access code if you were given one). Google should show an account picker. If you are already signed in as the wrong Foundations user, choose **Use a different account** on the Connect / Signed in screen, then sign in again.
@@ -77,11 +77,11 @@ After the host shows the server as connected:
 
 1. **List element kinds** (`elements_kinds`) — free (0 credits); returns kind names.
 2. **Search elements** (`elements_search`) — e.g. query `button` or `heatmap`; returns briefs only.
-3. **Get element specs** (`elements_get`) — pass one slug from search; returns the spec body (uses credits / entitlement).
-4. **List persona roster** (`personas_roster`) — free; returns cohort personas / kinds / councils briefs.
-5. **Get personas** (`personas_get`) — pass a slug; costs credits; sets soft-active focus for the shell toast.
+3. **Get element specs** (`elements_get`) — pass one slug from search, or `terms` for a batch of up to 12.
+4. **List persona roster** (`personas_roster`) — account session; returns roster briefs.
+5. **Council guide** (`councils_run_guide`) — read this before the first `councils_run_submit`. Submit stores a run you already wrote. The server does not score it.
 
-You should see human-readable tool **titles**. Admin-only tools (publish, blog write, etc.) should not appear for a normal or reviewer account.
+You should see human-readable tool **titles**. Operator tools (publish, stage, blog write, spells, research) should not appear.
 
 ## Troubleshooting
 
